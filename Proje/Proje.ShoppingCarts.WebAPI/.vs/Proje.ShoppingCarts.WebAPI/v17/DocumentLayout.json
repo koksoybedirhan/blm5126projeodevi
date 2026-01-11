@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.ShoppingCarts.WebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA12CF02-547F-4E36-BD0E-3BC4FC20F61A}|Proje.ShoppingCarts.WebAPI.csproj|c:\\users\\bedirhan\\desktop\\ytu\\blm5126\\bedirhankoksoy24501028donemprojesi\\proje\\proje.shoppingcarts.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA12CF02-547F-4E36-BD0E-3BC4FC20F61A}|Proje.ShoppingCarts.WebAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA12CF02-547F-4E36-BD0E-3BC4FC20F61A}|Proje.ShoppingCarts.WebAPI.csproj|c:\\users\\bedirhan\\desktop\\ytu\\blm5126\\bedirhankoksoy24501028donemprojesi\\proje\\proje.shoppingcarts.webapi\\dtos\\changeproductstockdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA12CF02-547F-4E36-BD0E-3BC4FC20F61A}|Proje.ShoppingCarts.WebAPI.csproj|solutionrelative:dtos\\changeproductstockdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA12CF02-547F-4E36-BD0E-3BC4FC20F61A}|Proje.ShoppingCarts.WebAPI.csproj|c:\\users\\bedirhan\\desktop\\ytu\\blm5126\\bedirhankoksoy24501028donemprojesi\\proje\\proje.shoppingcarts.webapi\\dtos\\createorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA12CF02-547F-4E36-BD0E-3BC4FC20F61A}|Proje.ShoppingCarts.WebAPI.csproj|solutionrelative:dtos\\createorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA12CF02-547F-4E36-BD0E-3BC4FC20F61A}|Proje.ShoppingCarts.WebAPI.csproj|c:\\users\\bedirhan\\desktop\\ytu\\blm5126\\bedirhankoksoy24501028donemprojesi\\proje\\proje.shoppingcarts.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA12CF02-547F-4E36-BD0E-3BC4FC20F61A}|Proje.ShoppingCarts.WebAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA12CF02-547F-4E36-BD0E-3BC4FC20F61A}|Proje.ShoppingCarts.WebAPI.csproj|c:\\users\\bedirhan\\desktop\\ytu\\blm5126\\bedirhankoksoy24501028donemprojesi\\proje\\proje.shoppingcarts.webapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA12CF02-547F-4E36-BD0E-3BC4FC20F61A}|Proje.ShoppingCarts.WebAPI.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChangeProductStockDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.ShoppingCarts.WebAPI\\Dtos\\ChangeProductStockDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ChangeProductStockDto.cs",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.ShoppingCarts.WebAPI\\Dtos\\ChangeProductStockDto.cs",
+              "RelativeToolTip": "Dtos\\ChangeProductStockDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T20:27:10.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateOrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.ShoppingCarts.WebAPI\\Dtos\\CreateOrderDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CreateOrderDto.cs",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.ShoppingCarts.WebAPI\\Dtos\\CreateOrderDto.cs",
+              "RelativeToolTip": "Dtos\\CreateOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T13:15:09.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.ShoppingCarts.WebAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.ShoppingCarts.WebAPI\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-04T08:35:44.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.ShoppingCarts.WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.ShoppingCarts.WebAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-04T08:34:47.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.ShoppingCarts.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.ShoppingCarts.WebAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAGgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T08:33:51.253Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

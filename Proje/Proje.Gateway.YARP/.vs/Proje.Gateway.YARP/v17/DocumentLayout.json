@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A80305AC-0950-4FB8-84E7-31C0E4F2975D}|Proje.Gateway.YARP.csproj|c:\\users\\bedirhan\\desktop\\ytu\\blm5126\\bedirhankoksoy24501028donemprojesi\\proje\\proje.gateway.yarp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A80305AC-0950-4FB8-84E7-31C0E4F2975D}|Proje.Gateway.YARP.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A80305AC-0950-4FB8-84E7-31C0E4F2975D}|Proje.Gateway.YARP.csproj|c:\\users\\bedirhan\\desktop\\ytu\\blm5126\\bedirhankoksoy24501028donemprojesi\\proje\\proje.gateway.yarp\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A80305AC-0950-4FB8-84E7-31C0E4F2975D}|Proje.Gateway.YARP.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A80305AC-0950-4FB8-84E7-31C0E4F2975D}|Proje.Gateway.YARP.csproj|c:\\users\\bedirhan\\desktop\\ytu\\blm5126\\bedirhankoksoy24501028donemprojesi\\proje\\proje.gateway.yarp\\proje.gateway.yarp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A80305AC-0950-4FB8-84E7-31C0E4F2975D}|Proje.Gateway.YARP.csproj|solutionrelative:proje.gateway.yarp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A80305AC-0950-4FB8-84E7-31C0E4F2975D}|Proje.Gateway.YARP.csproj|c:\\users\\bedirhan\\desktop\\ytu\\blm5126\\bedirhankoksoy24501028donemprojesi\\proje\\proje.gateway.yarp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A80305AC-0950-4FB8-84E7-31C0E4F2975D}|Proje.Gateway.YARP.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A80305AC-0950-4FB8-84E7-31C0E4F2975D}|Proje.Gateway.YARP.csproj|c:\\users\\bedirhan\\desktop\\ytu\\blm5126\\bedirhankoksoy24501028donemprojesi\\proje\\proje.gateway.yarp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A80305AC-0950-4FB8-84E7-31C0E4F2975D}|Proje.Gateway.YARP.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A80305AC-0950-4FB8-84E7-31C0E4F2975D}|Proje.Gateway.YARP.csproj|c:\\users\\bedirhan\\desktop\\ytu\\blm5126\\bedirhankoksoy24501028donemprojesi\\proje\\proje.gateway.yarp\\services\\jwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A80305AC-0950-4FB8-84E7-31C0E4F2975D}|Proje.Gateway.YARP.csproj|solutionrelative:services\\jwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-06T06:56:35.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Proje.Gateway.YARP.csproj",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\Proje.Gateway.YARP.csproj",
+              "RelativeDocumentMoniker": "Proje.Gateway.YARP.csproj",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\Proje.Gateway.YARP.csproj",
+              "RelativeToolTip": "Proje.Gateway.YARP.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-06T06:56:27.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\Services\\JwtProvider.cs",
+              "RelativeDocumentMoniker": "Services\\JwtProvider.cs",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\Services\\JwtProvider.cs",
+              "RelativeToolTip": "Services\\JwtProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:41:45.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-06T06:34:15.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-06T06:33:00.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\YTU\\BLM5126\\BedirhanKoksoy24501028DonemProjesi\\Proje\\Proje.Gateway.YARP\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAEoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:28:58.418Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
