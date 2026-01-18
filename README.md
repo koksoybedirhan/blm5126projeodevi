@@ -1,4 +1,4 @@
-🛒 Mikroservis Tabanlı E-Ticaret Platformu 
+Mikroservis Tabanlı E-Ticaret Platformu 
 
 !!!Projenin frontend dosyaları github kaynaklı hata yüzünden açılmamaktadır. Linke tıklayarak frontendi inceleyebilirsiniz!!!<br>
 https://drive.google.com/drive/folders/1uk2f0AdppZBEHNJ6q2qVIGAEXomYxTji?usp=drive_link<br><br>
@@ -6,15 +6,15 @@ https://drive.google.com/drive/folders/1uk2f0AdppZBEHNJ6q2qVIGAEXomYxTji?usp=dri
 Bu proje, modern ileri yazılım mimarisi prensipleri doğrultusunda geliştirilmiş, ölçeklenebilir ve bağımsız servislerden oluşan bir e-ticaret çözümüdür. <br> Her bir mikroservis kendi veri tabanından ve iş mantığından sorumlu olup, sistem genelinde veri izolasyonu ve yüksek dayanıklılık hedeflenmiştir. <br><br>
 
 --------------------------------------------------------------------------------
-🛠️ Teknoloji Yığını 
+Teknoloji Yığını 
 • API Gateway: YARP (Yet Another Reverse Proxy) altyapısı ile merkezi trafik yönetimi sağlanmaktadır. <br>
 • Kimlik Doğrulama: Güvenlik katmanı olarak JWT (JSON Web Token) Bearer şeması kullanılmaktadır. <br>
 • Veri Katmanı: Servis bazlı veri tabanı (Database-per-Service) yaklaşımı ile SQL Server, MongoDB ve PostgreSQL sistemleri entegre edilmiştir. <br>
 • İletişim: Mikroservisler arası senkron veri transferi HttpClient protokolü üzerinden yürütülmektedir. <br><br>
 
 --------------------------------------------------------------------------------
-📊 Sistem Tasarımı ve Modelleme 
-Projenin analiz ve tasarım süreçleri, sistemin hem statik yapısını hem de dinamik akışlarını kapsayacak şekilde temel diyagramlar üzerinden kurgulanmıştır. <br> Tüm görseller /images klasörü altında yer almaktadır. <br><br>
+Sistem Tasarımı ve Modelleme 
+Projenin analiz ve tasarım süreçleri, sistemin hem statik yapısını hem de dinamik akışlarını kapsayacak şekilde temel diyagramlar üzerinden kurgulanmıştır. <br> Tüm görseller /Rapor klasörü altında yer almaktadır. <br><br>
 1. Kullanım Senaryosu Diyagramı (Use Case Diagram) 
 <img src="Rapor/usecase.png" width="800"> <br>
 • Açıklama: Sistemin işlevsel gereksinimlerini aktör bazlı olarak temsil eder. <br>
